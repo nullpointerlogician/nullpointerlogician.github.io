@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NullPointerLogician — Portfolio</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; margin: 0; background: #0d1117; color: #c9d1d9; line-height: 1.6; }
+  .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+  header { border-bottom: 1px solid #30363d; padding-bottom: 24px; margin-bottom: 40px; }
+  header h1 { margin: 0; font-size: 2rem; letter-spacing: -0.5px; }
+  header .subtitle { color: #8b949e; margin-top: 8px; font-size: 1rem; }
+  .projects h2 { font-size: 1.25rem; margin-bottom: 20px; color: #c9d1d9; }
+  .project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+  .project-card { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 24px; transition: transform 0.2s, border-color 0.2s; }
+  .project-card:hover { border-color: #58a6ff; transform: translateY(-2px); }
+  .project-card h3 { margin: 0 0 12px 0; font-size: 1.1rem; color: #c9d1d9; }
+  .project-card p { font-size: 0.9rem; color: #8b949e; margin-bottom: 16px; line-height: 1.5; }
+  .project-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 16px; }
+  .tag { font-size: 0.7rem; padding: 2px 8px; border-radius: 4px; background: #21262d; color: #8b949e; border: 1px solid #30363d; }
+  .project-link { display: inline-block; padding: 8px 16px; background: #58a6ff; color: #000; text-decoration: none; border-radius: 6px; font-weight: 600; font-size: 0.9rem; }
+  .project-link:hover { background: #79c0ff; }
+  footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid #30363d; font-size: 0.85rem; color: #8b949e; }
+  footer a { color: #58a6ff; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <h1>NullPointerLogician</h1>
+  <div class="subtitle">Open-source contributions · Issue triage</div>
+</header>
+
+<section class="projects">
+  <h2>Projects</h2>
+  <div class="project-grid">
+    <article class="project-card">
+      <h3>Issue Triage Dashboard</h3>
+      <p>Read-only overview of GitHub issues and PRs. Issues ranked by merge proximity; linked PRs ranked by compliance. Search, verdict filters, sort by proximity/created/number.</p>
+      <div class="project-tags">
+        <span class="tag">GitHub</span>
+        <span class="tag">Dashboard</span>
+        <span class="tag">Triage</span>
+      </div>
+      <a href="issue-triage-dashboard/" class="project-link">View dashboard &rarr;</a>
+    </article>
+  </div>
+</section>
+
+<footer>
+  <p>Open-source contribution tools by <strong>NullPointerLogician</strong> · <a href="https://github.com/nullpointerlogician" target="_blank">GitHub</a></p>
+</footer>
+</div>
+</body>
+</html>

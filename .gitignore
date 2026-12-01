@@ -1,0 +1,21 @@
+# GitHub Pages portfolio — do not commit offline pipeline artifacts
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+dashboard_data.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
